@@ -1,0 +1,87 @@
+{
+  "name": "Geri Assist — Geriatría, VGI y Ortogeriatría",
+  "short_name": "Geri Assist",
+  "description": "PWA clínica 100 % offline para Geriatría, Valoración Geriátrica Integral (VGI) y Ortogeriatría en México (NOM-004-SSA3-2012, RIS Art. 29-30, Beers 2023).",
+  "id": "./",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "categories": [
+    "medical",
+    "health",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Valoración Geriátrica Integral",
+      "short_name": "VGI",
+      "description": "Barthel, Lawton, FRAIL, MNA-SF, SARC-F, Mini-Cog, ACB y Renal",
+      "url": "./#vgi",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Síndromes Agudos",
+      "short_name": "Agudos",
+      "description": "4AT/CAM, Ortogeriatría, Ortostatismo, Hipernatremia y Loeb",
+      "url": "./#agudos",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Recetas y Beers",
+      "short_name": "Recetas",
+      "description": "Protocolos geriátricos con candados Beers 2023, Parkinson y TFG",
+      "url": "./#recetas",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Notas NOM-004",
+      "short_name": "Notas",
+      "description": "8 formatos geriátricos NOM-004-SSA3-2012 con bloque de 4 esferas VGI",
+      "url": "./#notas",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
